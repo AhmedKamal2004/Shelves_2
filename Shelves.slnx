@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Shelves.API/Shelves.API.csproj" />
+    <Project Path="src/Shelves.Domain/Shelves.Domain.csproj" />
+    <Project Path="src/Shelves.Services/Shelves.Services.csproj" />
+  </Folder>
+</Solution>
